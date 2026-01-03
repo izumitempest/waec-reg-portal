@@ -1,0 +1,4 @@
+registration_id,full_name,dob,gender,school,status,subjects
+WAEC-6E6A7EC3,John Doe,01/01/2005,Male,Lagos Grammar School,Registered,"Mathematics, English Language, Civic Education, Physics, Further Mathematics, Geography, Government"
+WAEC-4E7D94D9,Hollow Knight,28/07/2007,Male,Classic,Registered,"Mathematics, English Language, Physics, Economics, Geography, Biology, Civic Education"
+WAEC-BBB4F39A,Jane Doe,01/01/2008,Female,West High,Registered,"Mathematics, English Language, Civic Education, Physics, Further Mathematics, Geography, Government"

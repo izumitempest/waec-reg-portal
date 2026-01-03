@@ -1,0 +1,53 @@
+[
+    {
+        "registration_id": "WAEC-6E6A7EC3",
+        "full_name": "John Doe",
+        "dob": "01/01/2005",
+        "gender": "Male",
+        "school": "Lagos Grammar School",
+        "subjects": [
+            "Mathematics",
+            "English Language",
+            "Civic Education",
+            "Physics",
+            "Further Mathematics",
+            "Geography",
+            "Government"
+        ],
+        "status": "Registered"
+    },
+    {
+        "registration_id": "WAEC-4E7D94D9",
+        "full_name": "Hollow Knight",
+        "dob": "28/07/2007",
+        "gender": "Male",
+        "school": "Classic",
+        "subjects": [
+            "Mathematics",
+            "English Language",
+            "Physics",
+            "Economics",
+            "Geography",
+            "Biology",
+            "Civic Education"
+        ],
+        "status": "Registered"
+    },
+    {
+        "registration_id": "WAEC-BBB4F39A",
+        "full_name": "Jane Doe",
+        "dob": "01/01/2008",
+        "gender": "Female",
+        "school": "West High",
+        "subjects": [
+            "Mathematics",
+            "English Language",
+            "Civic Education",
+            "Physics",
+            "Further Mathematics",
+            "Geography",
+            "Government"
+        ],
+        "status": "Registered"
+    }
+]

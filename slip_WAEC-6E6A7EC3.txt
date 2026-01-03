@@ -1,0 +1,20 @@
+
+============================================================
+              WEST AFRICAN EXAMINATIONS COUNCIL
+                   EXAMINATION SLIP
+============================================================
+REGISTRATION ID: WAEC-6E6A7EC3
+FULL NAME:       JOHN DOE
+DATE OF BIRTH:   01/01/2005
+GENDER:          MALE
+SCHOOL:          LAGOS GRAMMAR SCHOOL
+------------------------------------------------------------
+REGISTERED SUBJECTS:
+- Mathematics
+- English Language
+- Civic Education
+- Physics
+- Further Mathematics
+- Geography
+- Government
+============================================================
